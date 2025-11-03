@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            user-select: none;
+        }
+
+        .back {
+            border: 1px solid black;
+            height: 500px;
+            background-image: url(https://user-images.githubusercontent.com/33485020/108069438-5ee79d80-7089-11eb-8264-08fdda7e0d11.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+
+
+
+
+        }
+
+        .black {
+            background-color: rgba(0, 0, 0, 0.804);
+            height: 500px;
+        }
+
+
+        header {
+            /* background-color: rgba(0, 0, 0, 0.643); */
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+
+        }
+
+        .net {
+            color: red;
+            font-size: 80px;
+            padding-left: 50px;
+            font-style: italic;
+
+        }
+
+        .b2 {
+            height: 40px;
+            width: 120px;
+            font-size: 20px;
+            margin-right: 20px;
+            border-radius: 10px;
+            color: white;
+            background-color: rgba(0, 0, 0, 0);
+            border: 1px solid white;
+        }
+
+        .b2:hover {
+            transform: scale(1.03);
+        }
+
+        .b3 {
+            height: 40px;
+            width: 120px;
+            font-size: 20px;
+            color: aliceblue;
+            background-color: red;
+            margin-right: 100px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        .b3:hover {
+            background-color: rgb(143, 10, 10);
+            transform: scale(1.03);
+        }
+
+        .card {
+            text-align: center;
+            margin-top: 70px;
+            /* background-color: rgba(0, 0, 0, 0.537); */
+
+        }
+
+        .h1 {
+            font-size: 50px;
+            color: aliceblue;
+        }
+
+        .p {
+            color: aliceblue;
+            font-size: 20px;
+            margin-top: 10px;
+        }
+
+        .p1 {
+            color: aliceblue;
+            font-size: 13px;
+            margin-top: 20px;
+        }
+
+        .get {
+            color: aliceblue;
+            background-color: red;
+            height: 31px;
+            width: 110px;
+            margin-left: 0px;
+            margin-top: 20px;
+            justify-content: center;
+            border-radius: 5px;
+            border: none;
+        }
+
+        .get:hover {
+            transform: scale(1.02);
+        }
+
+        .email {
+            height: 80px;
+        }
+
+        .line {
+            border: 3px solid rgb(203, 27, 68);
+        }
+
+        .main2 {
+            border: 1px solid black;
+            background-color: black;
+        }
+
+        .trend {
+            color: aliceblue;
+            margin-left: 280px;
+            margin-top: 20px;
+            font-size: 30px;
+            justify-content: center;
+
+
+        }
+
+        .image {
+            display: flex;
+            gap: 40px;
+            margin-left: 80px;
+            margin-top: 50px;
+            margin-bottom: 30px;
+            justify-content: center;
+        }
+
+        .image1 {
+            height: 350px;
+            width: 250px;
+        }
+
+
+
+        .main3 {
+            color: aliceblue;
+            display: flex;
+            margin-left: 200px;
+
+
+        }
+
+        .box1 {
+            border: 3px solid white;
+            height: 30px;
+            width: 50px;
+            margin-top: 300px;
+            color: aliceblue;
+        }
+
+        .more1 {
+            color: rgb(255, 253, 253);
+        }
+
+        .main4 {
+            background-color: rgb(0, 0, 0);
+        }
+
+        .box5 {
+            border: 1px solid rgb(237, 226, 226);
+            height: 250px;
+            margin-top: 20px;
+            width: 295px;
+            border-radius: 8px;
+            background: #3a2170;
+            background: linear-gradient(90deg, rgba(58, 33, 112, 1) 0%, rgba(43, 2, 59, 1) 100%);
+            justify-content: center;
+            margin-left: 80px;
+
+
+        }
+
+        /* ---------- */
+
+
+        .box2 {
+            border: 1px solid black;
+            height: 850px;
+            background-color: black;
+        }
+
+        .font6 {
+            color: white;
+            font-size: 40px;
+            margin-left: 80px;
+        }
+
+        .question {
+            border: 1px solid black;
+            height: 100px;
+            width: 1400px;
+            margin-top: 10px;
+            margin-left: 270px;
+            color: white;
+            background-color: rgba(131, 131, 115, 0.877);
+            display: flex;
+            padding-left: 20px;
+            align-items: center;
+
+        }
+
+        .plus {
+            float: right;
+            margin-left: 1185px;
+            font-size: 50px;
+        }
+
+        .plus1 {
+            float: right;
+            margin-left: 1080px;
+            font-size: 50px;
+        }
+
+        .plus2 {
+            float: right;
+            margin-left: 1160px;
+            font-size: 50px;
+        }
+
+        .plus3 {
+            float: right;
+            margin-left: 1185px;
+            font-size: 50px;
+        }
+
+        .plus4 {
+            float: right;
+            margin-left: 1090px;
+            font-size: 50px;
+        }
+
+        .plus5 {
+            float: right;
+            margin-left: 1140px;
+            font-size: 50px;
+        }
+
+
+
+        .email10 {
+            margin-bottom: 300px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="back">
+        <div class="black">
+            <header>
+                <div class="net">NETFLIX</div>
+                <div class="b1">
+                    <button class="b2">English</button>
+                    <button class="b3">Sing in</button>
+                </div>
+            </header>
+            <section class="card">
+                <h1 class="h1" style="font-size: 70px;">Unlimited movies,<br> TV shows and more</h1>
+                <p class="p" style="font-size: 30px;">Starts at 149. Cancel at any time.</p>
+                <p class="p1" style="font-size: 15px;">Ready to watch? Enter your email to create or restart your
+                    membership.</p>
+                <div class="email" style="height: 70px;">
+                    <input
+                        style="height: 50px; width: 500px; font-size: 20px; background-color: rgba(0, 0, 0, 0.512); color: aliceblue;"
+                        type="text" placeholder="Email adress">
+                    <button class="get" style="height: 50px; width: 200px; font-size: 30px;">Get Started></button>
+                </div>
+                <div class="get1">
+
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+
+    <div class="line"></div>
+
+
+    <section class="main2">
+        <div class="trend">Trending Now</div>
+        <div class="image">
+            <div><img height="100%" width="100%" class="image1" src="./images/Captain_America-_Civil_War.webp" alt=""></div>
+            <div><img class="image1"
+                    src="./images/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2U5NGM0Y2Q1LTAyYTItNGFjNC1hNWZhLWMzYjJjOTdjMTFhOS5qcGc="
+                    alt=""></div>
+            <div><img class="image1" src="./images/images.jfif" alt=""></div>
+            <div><img class="image1" src="./images/p_drstrangeinthemultiverseofmadness_245_476cabb1.jpeg" alt=""></div>
+            <div><img class="image1" src="./images/The_Avengers_(2012_film)_poster.jpg" alt=""></div>
+        </div>
+
+    </section>
+
+    <section class="main4">
+        <div class="more1">
+            <p class="" style="font-size: 30px; margin-left: 280px; width: 600px; padding-bottom: 40px;">More reasons to join</p>
+        </div>
+        <div class="main3">
+
+            <div class="box5">
+                <h1 style="margin-top: 10px; font-size: 27px; margin-left: 5px;">Enjoy on your TV</h1>
+                <p style="font-size: 17px; margin-left: 5px;margin-top: 5px;">Watch on smart TVs, PlayStation, Xbox,
+                    Chromecast, Apple TV, Blu-ray players and more.</p>
+                <i class="fa-solid fa-desktop" style="margin-top: 100px; margin-left: 250px;font-size: 30px;"></i>
+            </div>
+            <div class="box5">
+                <h1 style="margin-top: 10px; font-size: 27px; margin-left: 5px;">Download your shows to watch offline
+                </h1>
+                <p style="font-size: 17px; margin-left: 5px;">
+                    Save your favourites easily and always have something to watch.
+                </p>
+                <i class="fa-solid fa-download" style="margin-top: 95px; margin-left: 250px;font-size: 30px;"></i>
+            </div>
+            <div class="box5">
+                <h1 style="margin-top: 10px; font-size: 27px; margin-left: 5px;">
+                    Watch everywhere
+                </h1>
+                <p style="font-size: 17px; margin-left: 5px;">Stream unlimited movies and TV shows on
+                    your phone, tablet, laptop, and TV.</p>
+                <i class="fa-brands fa-wpexplorer" style="margin-top: 125px; margin-left: 250px;font-size: 30px;"></i>
+            </div>
+            <div class="box5">
+                <h1 style="margin-top: 10px; font-size: 27px; margin-left: 5px;">Create profiles for kids</h1>
+                <p style="font-size: 17px; margin-left: 5px;">
+                    Send kids on adventures with their favourite characters in a space made just for them — free with
+                    your membership.
+                </p>
+                <i class="fa-solid fa-face-smile" style="margin-top: 105px; margin-left: 250px;font-size: 30px;"></i>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section>
+        <div class="box2">
+            <div>
+                <div class="font6" style="font-size: 33px; margin-left: 280px; margin-top: 50px; margin-bottom: 20px; ">Frequently Asked
+                    Questions</div>
+                <div class="question" style="font-size: 20px;">What is Netflix? <div class="plus">+</div>
+                </div>
+                <div class="question" style="font-size: 20px;">How much does Netflix cost? <div class="plus1">+</div>
+                </div>
+                <div class="question" style="font-size: 20px;">Where can i watch? <div class="plus2">+</div>
+                </div>
+                <div class="question" style="font-size: 20px;">How do i cancel? <div class="plus3">+</div>
+                </div>
+                <div class="question" style="font-size: 20px;">What can i watch on Netflix? <div class="plus4">+</div>
+                </div>
+                <div class="question" style="font-size: 20px;">Is Netflix goodfor kids? <div class="plus5">+</div>
+                </div>
+            </div>
+
+
+            <section style="margin-left: 31%;">
+                <p class="p1" style="font-size: 15px; margin-top: 50px;">Ready to watch? Enter your email to create or restart your
+                    membership.</p>
+                <div class="email" style="height: 70px;">
+                    <input
+                        style="height: 50px; width: 500px; font-size: 20px; background-color: rgba(0, 0, 0, 0.512); color: aliceblue;"
+                        type="text" placeholder="Email adress">
+                    <button class="get" style="height: 50px; width: 200px; font-size: 30px;">Get Started></button>
+                </div>
+
+
+            </section>
+
+    </section>
+
+
+    <footer style="background-color: black; padding-top: 80px;">
+        <div style="border: 1px solid black; width: 75%; color: white; height: 500px; margin-left: 14%;">
+            <p style="font-size: 20px;">Questions? Call 000-800-919-1743</p>
+            <span
+                style="display: flex; justify-content: center;  gap: 15%; flex-wrap: wrap; text-decoration: underline;">
+                <div>
+                    <ul style="list-style: none; cursor: pointer;">
+                        <li style="margin-top: 50px;">FAQ</li>
+                        <li style="margin-top: 20px;">Investor Relations</li>
+                        <li style="margin-top: 20px;">Privacy</li>
+                        <li style="margin-top: 20px;">Speed Test</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul style="list-style: none; cursor: pointer;">
+                        <li style="margin-top: 50px;">Help Centre</li>
+                        <li style="margin-top: 20px;">Jobs</li>
+                        <li style="margin-top: 20px;">Cookie Preferences</li>
+                        <li style="margin-top: 20px;">Legal Notices</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul style="list-style: none; cursor: pointer;">
+                        <li style="margin-top: 50px;">Account</li>
+                        <li style="margin-top: 20px;">Ways to Watch</li>
+                        <li style="margin-top: 20px;">Corporate Information</li>
+                        <li style="margin-top: 20px;">Only on Netflix</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul style="list-style: none; cursor: pointer;">
+                        <li style="margin-top: 50px;">Media Centre</li>
+                        <li style="margin-top: 20px;">Terms of Use</li>
+                        <li style="margin-top: 20px;">Contact Us</li>
+                    </ul>
+                </div>
+            </span>
+            <button class="b2" style="margin-top: 50px; margin-left: 10%;">English</button>
+
+            <p style="margin-left: 10%; margin-top: 35px;">Netflix India</p>
+            <span style="display: flex; margin-top: 30px;margin-left: 10%;">
+                <div style="color: rgb(190, 187, 187);">This page is protected by Google reCAPTCHA to ensure you're not a bot.</div>
+                <div style="color: rgb(35, 80, 244); text-decoration: underline;">Learn More.</div>
+            </span>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+</body>
+
+</html>
